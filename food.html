@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>food</title>
+    <style>
+      *{ 
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body{ 
+        background-color: antiquewhite;
+      }
+      header{ 
+        background: radial-gradient(white,red);
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: bold;
+        padding: 30px;
+        text-align: center;
+        color: blue;
+      }
+      h1{ 
+        text-transform: capitalize;
+        font-size: 30px;
+        text-decoration: underline;
+      }
+      header > p{ 
+        font-size: 15px;
+        color: black;
+      }
+      .container{ 
+        margin: 10px 0px;
+        width: 300px;
+        height: auto;
+        background-color: aliceblue;
+        background-size: cover;
+        border: 2px solid black;
+        text-align: center;
+     
+      }
+         h2{ 
+          font-weight: bold;
+        text-transform: capitalize;
+        font-size: 20px;
+        text-decoration: underline;
+        color: blue;
+        font-family: 'Courier New', Courier, monospace;
+      }
+      .container >p{ 
+        color: black;
+        font-size: 15px;
+        font-family: 'Courier New', Courier, monospace;
+        font-style: italic;
+        font-weight: bold;
+      }
+      button{ 
+        color: black;
+        border-radius: 2px;
+        padding: 10px;
+        background-color: palegreen;
+        cursor: pointer;
+        transition: background-color 0.5s;
+      }
+      button:hover{ 
+        background-color:rgba(3, 220, 248, 0.961) ;
+       
+      }
+      section{ 
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px;
+        align-items: baseline;
+      }
+      @media(max-width:480px){
+           section{
+            display: grid; 
+        grid-template-columns: 1fr;
+        align-items: center;
+       
+        
+       }
+           header{ 
+        background: radial-gradient(white,red);
+        font-family: 'Courier New', Courier, monospace;
+        font-weight: bold;
+        padding: 20px;
+        text-align: center;
+        color: blue;
+        line-height: normal;
+        text-wrap: wrap;
+      }
+           h1{ 
+        text-transform: capitalize;
+        font-size: 20px;
+        text-decoration: underline;
+      }
+      header > p{ 
+        font-size: 10px;
+        color: black;
+      }
+      
+      }
+      @media(min-width:768px){ 
+             section{ 
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+        
+      }
+        @media(min-width:1024px){ 
+             section{ 
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        
+      }
+
+    </style>
+</head>
+<body>
+   
+      <header>
+        <h1>our food contain</h1>
+        <p>we buy foods wich have high protein,vitamin and lipids</p>
+      </header>
+      <main>
+    <section>
+        <div class="container">
+           <h2> hambeegar</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx_kdFIwZ0oIPTursgPVJgeHV1Sp7x3QG0RQ&s" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cunno broten leh</p>
+    <button type="submit">Order Now</button>
+    </div>
+          <div class="container">
+            <h2>chicken</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSegDiDaEfUR827lPwGHvLaY_6TVVIUfQGp7w&s" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cuno vitamin leh</p>
+    <button type="submit">Order Now</button>
+          </div>
+          <div class="container">
+            <h2>salad</h2>
+    <img src="https://img.freepik.com/free-photo/top-view-table-full-food_23-2149209253.jpg?semt=ais_hybrid&w=740&q=80" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cuno caafimaad leh</p>
+    <button type="submit">Order Now</button>
+    </div>
+          <div class="container">
+            <h2>burger</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJndRXKniVD-dOQXAHZENzh75Xkf4ADEVRHw&s" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cuno burger leh</p>
+    <button type="submit">Order Now</button>
+    </div>
+          <div class="container">
+            <h2>pasta</h2>
+    <img src="https://m.employeesonlynyc.com/content/home/home-14.jpg" alt="sawir" style="width: 280px ; height:200px">
+     <p>waa cuno pasta leh</p>
+     <button type="submit">Order Now</button>
+    </div>
+        <div class="container">
+           <h2> hambeegar</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRx_kdFIwZ0oIPTursgPVJgeHV1Sp7x3QG0RQ&s" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cunno broten leh</p>
+    <button type="submit">Order Now</button>
+    </div>
+          <div class="container">
+            <h2>chicken</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSegDiDaEfUR827lPwGHvLaY_6TVVIUfQGp7w&s" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cuno vitamin leh</p>
+    <button type="submit">Order Now</button>
+          </div>
+          <div class="container">
+            <h2>salad</h2>
+    <img src="https://img.freepik.com/free-photo/top-view-table-full-food_23-2149209253.jpg?semt=ais_hybrid&w=740&q=80" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cuno caafimaad leh</p>
+    <button type="submit">Order Now</button>
+    </div>
+          <div class="container">
+            <h2>burger</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJndRXKniVD-dOQXAHZENzh75Xkf4ADEVRHw&s" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cuno burger leh</p>
+    <button type="submit">Order Now</button>
+    </div>
+          <div class="container">
+            <h2>salad</h2>
+    <img src="https://img.freepik.com/free-photo/top-view-table-full-food_23-2149209253.jpg?semt=ais_hybrid&w=740&q=80" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cuno caafimaad leh</p>
+    <button type="submit">Order Now</button>
+    </div>
+          <div class="container">
+            <h2>burger</h2>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJndRXKniVD-dOQXAHZENzh75Xkf4ADEVRHw&s" alt="sawir" style="width: 280px ; height:200px">
+    <p>waa cuno burger leh</p>
+    <button type="submit">Order Now</button>
+    </div>
+          <div class="container">
+            <h2>pasta</h2>
+    <img src="https://m.employeesonlynyc.com/content/home/home-14.jpg" alt="sawir" style="width: 280px ; height:200px">
+     <p>waa cuno pasta leh</p>
+     <button type="submit">Order Now</button>
+    </div>
+    </section>
+   </main> 
+</body>
+
+</html>
